@@ -14,6 +14,16 @@ export type Publication = {
 
 export const publications: Publication[] = [
   {
+    title: "正則化付き線形最小二乗問題において停留点が大域的最適解になる条件",
+    authors: ["藤野 創", "早川 諒"],
+    venue: "第41回信号処理シンポジウム, 2026年12月",
+    year: 2026,
+    month: 12,
+    type: "conference",
+    presentation: "oral",
+    url: "https://ken.ieice.org/ken/paper/Y2AH/",
+  },
+  {
     title: "Subarray orthogonal matching pursuit for block-sparse signals with unknown block partitions",
     authors: ["S. Fujino", "R. Hayakawa"],
     venue: "IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), Barcelona, Spain, May 2026",
