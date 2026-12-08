@@ -23,11 +23,11 @@ const timelineItems: TimelineItem[] = [
   { date: "2024-07", title: "画像処理エンジニア検定エキスパート 合格", description: "", type: "award" },
   { date: "2024-07", title: "応用情報技術者試験 合格", description: "", type: "award" },
   { date: "2025-03", title: "AtCoder Heuristic 青色", description: "レート 1600 達成", type: "trophy" },
-  { date: "2025-12", title: "ICPC Asia Yokohama Regional Contest 56位", description: "チーム KATUNI として出場", type: "trophy" },
+  { date: "2025-12", title: "The 2025 ICPC Asia Yokohama Regional Contest 56位", description: "チーム KATUNI として出場", type: "trophy" },
   { date: "2026-03", title: "東京農工大学卒業", description: "工学部 知能情報システム工学科", type: "school" },
   { date: "2026-04", title: "東京農工大学大学院入学", description: "工学府 知能情報システム工学専攻", type: "school" },
   { date: "2026-04", title: "TOEIC Listening & Reading 800点", description: "Listening 430点 / Reading 370点", type: "award" },
-  { date: "2026-12", title: "ICPC Asia Yokohama Regional Contest 52位", description: "チーム n0wc0w として出場", type: "trophy" },
+  { date: "2026-12", title: "The 2026 ICPC Asia Yokohama Regional Contest 52位", description: "チーム n0wc0w として出場", type: "trophy" },
 ]
 
 function accent(item: TimelineItem) {
