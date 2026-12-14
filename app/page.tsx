@@ -1,6 +1,7 @@
 import {
   ArrowUpRight,
   Github,
+  GraduationCap,
   Linkedin,
   Mail,
 } from "lucide-react"
@@ -64,6 +65,7 @@ export default function Home() {
             <a href="mailto:fujinoso.job@gmail.com"><Mail size={16} aria-hidden="true" /> メール</a>
             <a href="https://github.com/toufu-24" target="_blank" rel="noopener noreferrer"><Github size={16} aria-hidden="true" /> GitHub</a>
             <a href="https://www.linkedin.com/in/so-fujino-0b50873b4/" target="_blank" rel="noopener noreferrer"><Linkedin size={16} aria-hidden="true" /> LinkedIn</a>
+            <a href="https://scholar.google.com/citations?user=_5Ur6PMAAAAJ&hl=ja&oi=ao" target="_blank" rel="noopener noreferrer"><GraduationCap size={16} aria-hidden="true" /> Google Scholar</a>
           </div>
 
         </div>
@@ -116,6 +118,7 @@ export default function Home() {
           <a href="mailto:fujinoso.job@gmail.com"><Mail size={16} aria-hidden="true" /> メール</a>
           <a href="https://github.com/toufu-24" target="_blank" rel="noopener noreferrer"><Github size={16} aria-hidden="true" /> GitHub</a>
           <a href="https://www.linkedin.com/in/so-fujino-0b50873b4/" target="_blank" rel="noopener noreferrer"><Linkedin size={16} aria-hidden="true" /> LinkedIn</a>
+          <a href="https://scholar.google.com/citations?user=_5Ur6PMAAAAJ&hl=ja&oi=ao" target="_blank" rel="noopener noreferrer"><GraduationCap size={16} aria-hidden="true" /> Google Scholar</a>
         </div>
       </section>
 
